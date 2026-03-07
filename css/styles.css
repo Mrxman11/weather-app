@@ -1,0 +1,11 @@
+body {
+    font-family: var(--font-family-montserrat);
+    font-size: var(--font-size-24);
+    background-color: var(--color-navy-blue-100);
+    color: var(--color-white-100);
+
+    .panel {
+        border-radius: var(--border-radius-25);
+        background-color: var(--color-navy-gray-100);
+    }
+}

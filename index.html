@@ -1,38 +1,85 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-	<meta charset="utf-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title>Weather App</title>
 	<link rel="stylesheet" href="css/styles.css">
+	<link rel="stylesheet" href="css/tokens.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Widget</title>
 </head>
 <body>
-	<header>
-		<h1>Weather App</h1>
-		<nav>
-			<ul>
-				<li><a href="#">Home</a></li>
-				<li><a href="#">Forecast</a></li>
-				<li><a href="#">About</a></li>
-			</ul>
-		</nav>
-	</header>
-	<main>
-		<section id="current-weather" aria-labelledby="current-weather-heading">
-			<h2 id="current-weather-heading">Current Weather</h2>
-			<!-- Weather widget goes here -->
-		</section>
-		<section id="forecast" aria-labelledby="forecast-heading">
-			<h2 id="forecast-heading">Forecast</h2>
-			<!-- Forecast list goes here -->
-		</section>
-	</main>
-	<aside>
-		<h2>Location</h2>
-		<!-- Location/search controls -->
-	</aside>
-	<footer>
-		<p>&copy; 2026 Weather App</p>
-	</footer>
+
+    <article class="weather-widget">
+        
+        <section class="current-weather">
+            <header class="location-date">
+                <h1 class="day">Monday</h1>
+                <time class="date" datetime="2022-06-20">20 Jun 2022</time>
+                <div class="location">
+                    <span class="icon-location" aria-hidden="true">📍</span>
+                    <span>Biarritz, FR</span>
+                </div>
+            </header>
+            
+            <div class="temperature-display">
+                <span class="icon-weather-large" aria-label="Sunny">☀️</span>
+                <p class="current-temp">29 &deg;C</p>
+                <p class="weather-condition">Sunny</p>
+                <p class="high-low">H: 30 &deg;C L: 07 &deg;C</p>
+            </div>
+        </section>
+
+        <section class="weather-details-forecast">
+            
+            <dl class="weather-stats">
+                <div class="stat-row">
+                    <dt>Precipitation</dt>
+                    <dd>0%</dd>
+                </div>
+                <div class="stat-row">
+                    <dt>Humidity</dt>
+                    <dd>42%</dd>
+                </div>
+                <div class="stat-row">
+                    <dt>Wind</dt>
+                    <dd>3 km/h</dd>
+                </div>
+                <div class="stat-row">
+                    <dt>Air Quality</dt>
+                    <dd>61 - Moderate</dd>
+                </div>
+            </dl>
+
+            <ul class="forecast-list">
+                <li class="forecast-item active">
+                    <span class="icon-weather" aria-label="Sunny">☀️</span>
+                    <span class="day-name">Tue</span>
+                    <span class="day-temp">30 &deg;C</span>
+                </li>
+                <li class="forecast-item">
+                    <span class="icon-weather" aria-label="Partly Cloudy">⛅</span>
+                    <span class="day-name">Wed</span>
+                    <span class="day-temp">22 &deg;C</span>
+                </li>
+                <li class="forecast-item">
+                    <span class="icon-weather" aria-label="Rain">🌧️</span>
+                    <span class="day-name">Thu</span>
+                    <span class="day-temp">06 &deg;C</span>
+                </li>
+                <li class="forecast-item">
+                    <span class="icon-weather" aria-label="Sunny">☀️</span>
+                    <span class="day-name">Fry</span> <span class="day-temp">26 &deg;C</span>
+                </li>
+            </ul>
+
+            <button type="button" class="btn-location">
+                <span class="icon-location" aria-hidden="true">📍</span>
+                New York City
+            </button>
+
+        </section>
+        
+    </article>
+
 </body>
 </html>
