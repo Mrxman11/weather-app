@@ -3,6 +3,8 @@
     --color-white-100: #FFFFFF;
     --color-navy-gray-100: #272E37;
 
+    --primary-text-color: var(--color-white-100);
+
     --font-family-montserrat: montserrat;
     --font-size-12: #12;
     --font-size-14: #14;
