@@ -1,5 +1,146 @@
-body {
-    font-family: var(--font-family-montserrat);
-    font-size: var(--font-size-24);
-    background-color: var(--color-navy-blue-100)
+:root{
+	--bg-dark:#222831;
+	--panel-dark:#272e37;
+	--accent-start: rgba(136,235,239,0.9);
+	--accent-end: rgba(83,91,230,0.9);
+	--btn-start: rgba(144,217,224,0.95);
+	--btn-end: rgba(84,96,230,0.95);
+	--white: #ffffff;
+}
+
+*{box-sizing:border-box}
+body{
+	margin:0;
+	font-family: 'Montserrat', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+	background: #fff;
+	color:var(--white);
+}
+
+.weather-wrapper{
+	min-height:100vh;
+	display:flex;
+	align-items:center;
+	justify-content:center;
+	gap:32px;
+	padding:60px 20px;
+}
+
+.card{
+	border-radius:30px;
+	box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+}
+
+.card-left{
+	width:493px;
+	height:666px;
+	position:relative;
+	overflow:hidden;
+}
+
+.card-left .card-overlay{
+	position:absolute;
+	inset:0;
+	background-image: linear-gradient(144.5deg, var(--accent-start) 0%, var(--accent-end) 100%);
+	opacity:0.95;
+}
+
+.card-left .card-overlay::after{
+	content:'';
+	position:absolute;
+	inset:0;
+	background-image: url('https://www.figma.com/api/mcp/asset/8a3fa748-befc-4c5d-889f-6bad21075a64');
+	background-size:cover;
+	background-position:center;
+	opacity:0.2;
+	border-radius:30px;
+}
+
+.card-left .card-content{
+	position:relative;
+	z-index:1;
+	height:100%;
+	padding:36px 28px;
+	display:flex;
+	flex-direction:column;
+	justify-content:space-between;
+}
+
+.meta h1{
+	margin:0 0 6px 0;
+	font-size:37px;
+	font-weight:700;
+}
+.meta .date{
+	margin:0 0 14px 0;
+	font-size:22px;
+	font-weight:500;
+	opacity:0.95;
+}
+.meta .location{
+	margin:0;
+	display:flex;
+	align-items:center;
+	gap:10px;
+	font-weight:600;
+	font-size:16px;
+	opacity:0.95;
+}
+
+.icon{display:inline-block}
+.icon.small{width:18px;height:18px;opacity:0.95}
+.icon.large{width:95px;height:95px}
+.icon.midsmall{width:32px;height:32px}
+
+.weather-main{
+	color:var(--white);
+}
+.temp{
+	font-size:50px;
+	font-weight:700;
+	margin-top:8px;
+}
+.desc{
+	font-size:30px;
+	font-weight:700;
+	margin-top:6px;
+}
+.hl{
+	margin-top:10px;
+	font-weight:700;
+	opacity:0.95;
+}
+
+.card-right{
+	width:520px;
+	min-height:520px;
+	background:var(--bg-dark);
+	padding:42px 40px;
+	border-radius:25px;
+	display:flex;
+	flex-direction:column;
+	gap:22px;
+}
+
+.stats{display:flex;flex-direction:column;gap:14px}
+.stat-row{display:flex;justify-content:space-between;align-items:center}
+.stat-title{font-weight:700;font-size:20px;letter-spacing:0.5px}
+.stat-value{font-weight:500;font-size:20px}
+
+.forecast-row{display:flex;gap:12px;margin-top:6px}
+.forecast-card{flex:1;background:var(--panel-dark);border-radius:10px;padding:14px;box-shadow:1px 2px 4px rgba(0,0,0,0.3);display:flex;flex-direction:column;align-items:center;gap:8px;color:var(--white)}
+.forecast-card.featured{background:#fff;color:#000}
+.f-day{font-size:18px}
+.f-temp{font-weight:700}
+
+.location-btn{margin-top:18px;border:0;padding:12px 20px;border-radius:10px;color:#fff;font-weight:600;cursor:pointer;background-image:linear-gradient(96.25deg,var(--btn-start) 0%,var(--btn-end) 100%);display:inline-flex;align-items:center;gap:12px}
+
+/* Responsive */
+@media (max-width:1100px){
+	.weather-wrapper{flex-direction:column;align-items:center}
+	.card-left,.card-right{width:90%;max-width:700px}
+}
+
+@media (max-width:480px){
+	.temp{font-size:36px}
+	.desc{font-size:20px}
 }
