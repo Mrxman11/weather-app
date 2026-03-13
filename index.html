@@ -1,85 +1,77 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Weather App — Design Conversion</title>
+	<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
 	<link rel="stylesheet" href="css/styles.css">
-	<link rel="stylesheet" href="css/tokens.css">
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Weather Widget</title>
 </head>
 <body>
+	<main class="weather-wrapper">
+		<section class="card card-left" aria-labelledby="day">
+			<div class="card-overlay"></div>
+			<div class="card-content">
+				<div class="meta">
+					<h1 id="day">Monday</h1>
+					<p class="date">20 Jun 2022</p>
+					<p class="location"><img src="https://www.figma.com/api/mcp/asset/4beacb42-6a6d-43fc-bb3b-c7f58deede39" alt="loc" class="icon small"> Biarritz, FR</p>
+				</div>
 
-    <article class="weather-widget">
-        
-        <section class="current-weather">
-            <header class="location-date">
-                <h1 class="day">Monday</h1>
-                <time class="date" datetime="2022-06-20">20 Jun 2022</time>
-                <div class="location">
-                    <span class="icon-location" aria-hidden="true">📍</span>
-                    <span>Biarritz, FR</span>
-                </div>
-            </header>
-            
-            <div class="temperature-display">
-                <span class="icon-weather-large" aria-label="Sunny">☀️</span>
-                <p class="current-temp">29 &deg;C</p>
-                <p class="weather-condition">Sunny</p>
-                <p class="high-low">H: 30 &deg;C L: 07 &deg;C</p>
-            </div>
-        </section>
+				<div class="weather-main">
+					<img src="https://www.figma.com/api/mcp/asset/a5f2789e-de64-453b-b6f1-023ff89f15b9" alt="sun" class="icon large">
+					<div class="temp">29 °C</div>
+					<div class="desc">Sunny</div>
+					<div class="hl">H: 30 °C &nbsp; L: 07 °C</div>
+				</div>
+			</div>
+		</section>
 
-        <section class="weather-details-forecast">
-            
-            <dl class="weather-stats">
-                <div class="stat-row">
-                    <dt>Precipitation</dt>
-                    <dd>0%</dd>
-                </div>
-                <div class="stat-row">
-                    <dt>Humidity</dt>
-                    <dd>42%</dd>
-                </div>
-                <div class="stat-row">
-                    <dt>Wind</dt>
-                    <dd>3 km/h</dd>
-                </div>
-                <div class="stat-row">
-                    <dt>Air Quality</dt>
-                    <dd>61 - Moderate</dd>
-                </div>
-            </dl>
+		<aside class="card card-right">
+			<div class="stats">
+				<div class="stat-row">
+					<div class="stat-title">PRECIPITATION</div>
+					<div class="stat-value">0%</div>
+				</div>
+				<div class="stat-row">
+					<div class="stat-title">HUMIDITY</div>
+					<div class="stat-value">42%</div>
+				</div>
+				<div class="stat-row">
+					<div class="stat-title">WIND</div>
+					<div class="stat-value">3 km/h</div>
+				</div>
+				<div class="stat-row">
+					<div class="stat-title">AIR QUALITY</div>
+					<div class="stat-value">61 - Moderate</div>
+				</div>
+			</div>
 
-            <ul class="forecast-list">
-                <li class="forecast-item active">
-                    <span class="icon-weather" aria-label="Sunny">☀️</span>
-                    <span class="day-name">Tue</span>
-                    <span class="day-temp">30 &deg;C</span>
-                </li>
-                <li class="forecast-item">
-                    <span class="icon-weather" aria-label="Partly Cloudy">⛅</span>
-                    <span class="day-name">Wed</span>
-                    <span class="day-temp">22 &deg;C</span>
-                </li>
-                <li class="forecast-item">
-                    <span class="icon-weather" aria-label="Rain">🌧️</span>
-                    <span class="day-name">Thu</span>
-                    <span class="day-temp">06 &deg;C</span>
-                </li>
-                <li class="forecast-item">
-                    <span class="icon-weather" aria-label="Sunny">☀️</span>
-                    <span class="day-name">Fry</span> <span class="day-temp">26 &deg;C</span>
-                </li>
-            </ul>
+			<div class="forecast-row">
+				<div class="forecast-card featured">
+					<img src="https://www.figma.com/api/mcp/asset/5094f63b-04cd-46ba-adc9-a5b526f91097" alt="sun" class="icon midsmall">
+					<div class="f-day">Tue</div>
+					<div class="f-temp">30 °C</div>
+				</div>
+				<div class="forecast-card">
+					<img src="https://www.figma.com/api/mcp/asset/3b1e6d27-e7e8-4b00-a0e7-2bc0df4629f2" alt="cloud" class="icon midsmall">
+					<div class="f-day">Wed</div>
+					<div class="f-temp">22 °C</div>
+				</div>
+				<div class="forecast-card">
+					<img src="https://www.figma.com/api/mcp/asset/039f46dc-1750-4dd9-ba4e-71c8ff7178c7" alt="rain" class="icon midsmall">
+					<div class="f-day">Thu</div>
+					<div class="f-temp">06 °C</div>
+				</div>
+				<div class="forecast-card">
+					<img src="https://www.figma.com/api/mcp/asset/7b9d7612-e69e-44fd-a6b6-feb4a95f04de" alt="sun2" class="icon midsmall">
+					<div class="f-day">Fry</div>
+					<div class="f-temp">26 °C</div>
+				</div>
+			</div>
 
-            <button type="button" class="btn-location">
-                <span class="icon-location" aria-hidden="true">📍</span>
-                New York City
-            </button>
-
-        </section>
-        
-    </article>
-
+			<button class="location-btn"><img src="https://www.figma.com/api/mcp/asset/4beacb42-6a6d-43fc-bb3b-c7f58deede39" alt="loc" class="icon small"> New York City</button>
+		</aside>
+	</main>
 </body>
 </html>
